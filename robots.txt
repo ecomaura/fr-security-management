@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ecomaura.github.io/fr-security-management/sitemap.xml
