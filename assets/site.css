@@ -51,7 +51,7 @@ nav.main>a:hover,.dd>button:hover,nav.main a.on{border-color:var(--gold)}
 .svc a.img{color:#fff}.svc a.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}.svc a.img:hover img{transform:scale(1.03)}
 .svc a.img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,29,50,.9),rgba(16,29,50,.05) 70%)}
 .svc a>div{position:relative;z-index:1;padding:26px}.svc p{font-size:.95rem;margin:8px 0 14px}.svc a.img p{color:#dfe3e8}
-.svc .s1{grid-column:span 7;min-height:440px}.svc .s2{grid-column:span 5}.svc .s3,.svc .s4{grid-column:span 4}.svc .s5{grid-column:span 4}.svc .s6{grid-column:span 12;min-height:200px}.svc .s6.img{min-height:340px}
+.svc .s1{grid-column:span 7;min-height:440px}.svc .s2{grid-column:span 5}.svc .s3,.svc .s4,.svc .s5,.svc .s6,.svc .s7,.svc .s8{grid-column:span 4;min-height:300px}
 .svc a:not(.img){justify-content:space-between}.svc a:not(.img) h3{font-size:1.5rem}
 .why{display:grid;grid-template-columns:5fr 7fr;gap:80px}.why ol{list-style:none;padding:0}.why li{padding:26px 0;border-top:1px solid rgba(184,154,98,.4);display:grid;grid-template-columns:44px 1fr;gap:6px 12px}
 .why li:last-child{border-bottom:1px solid rgba(184,154,98,.4)}.why li:before{content:"";width:18px;height:1px;background:var(--gold);margin-top:.8em}.why li h3{font-size:1.35rem}.why li p{grid-column:2}
